@@ -1,0 +1,18 @@
+# Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Generated vector index (binary, regenerable via build_vector_db.py)
+data/processed/AXTI/vector_db/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="confidence" attr.type="string" />
+  <key id="d5" for="edge" attr.name="chunk_id" attr.type="string" />
+  <key id="d4" for="edge" attr.name="source_file" attr.type="string" />
+  <key id="d3" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d2" for="edge" attr.name="relation_id" attr.type="string" />
+  <key id="d1" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d0" for="node" attr.name="node_type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="AXTI">
+      <data key="d0">company</data>
+    </node>
+    <node id="as the foundational base material for many advanced electronic and optoelectronic devices">
+      <data key="d0">entity</data>
+    </node>
+    <node id="semi-insulating and semiconducting GaAs substrates">
+      <data key="d0">entity</data>
+    </node>
+    <node id="InP substrates">
+      <data key="d0">entity</data>
+    </node>
+    <node id="data center interconnects and telecommunications networks">
+      <data key="d0">entity</data>
+    </node>
+    <node id="Ge substrates">
+      <data key="d0">entity</data>
+    </node>
+    <node id="solar cells for satellite and terrestrial photovoltaic applications">
+      <data key="d0">entity</data>
+    </node>
+    <node id="high-purity gallium and germanium raw materials">
+      <data key="d0">entity</data>
+    </node>
+    <node id="power amplifiers for smartphones and wireless infrastructure">
+      <data key="d0">entity</data>
+    </node>
+    <node id="satellites">
+      <data key="d0">entity</data>
+    </node>
+    <node id="for InP substrate demand">
+      <data key="d0">entity</data>
+    </node>
+    <node id="AI infrastructure capital expenditure">
+      <data key="d0">entity</data>
+    </node>
+    <node id="its joint venture">
+      <data key="d0">entity</data>
+    </node>
+    <node id="potential export restrictions on gallium and germanium materials sourced from China, which">
+      <data key="d0">entity</data>
+    </node>
+    <node id="for revenue growth and improved utilization in coming periods">
+      <data key="d0">entity</data>
+    </node>
+    <edge source="AXTI" target="as the foundational base material for many advanced electronic and optoelectronic devices">
+      <data key="d1">serves_market</data>
+      <data key="d2">AXTI_REL_0001</data>
+      <data key="d3">These substrates serve as the foundational base material for many advanced electronic and optoelectronic devices.</data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+    <edge source="AXTI" target="semi-insulating and semiconducting GaAs substrates">
+      <data key="d1">produces</data>
+      <data key="d2">AXTI_REL_0002</data>
+      <data key="d3">Products and Technology  AXT produces semi-insulating and semiconducting GaAs substrates, which are used to fabricate radio frequency (RF) devices, power amplifiers, and laser diodes.</data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+    <edge source="AXTI" target="InP substrates">
+      <data key="d1">produces</data>
+      <data key="d2">AXTI_REL_0003</data>
+      <data key="d3">The company also manufactures InP substrates, which are critical raw materials for high-speed optical communication components such as laser diodes, photodetectors, and modulators used in data center </data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+    <edge source="AXTI" target="data center interconnects and telecommunications networks">
+      <data key="d1">serves_market</data>
+      <data key="d2">AXTI_REL_0004</data>
+      <data key="d3">The company also manufactures InP substrates, which are critical raw materials for high-speed optical communication components such as laser diodes, photodetectors, and modulators used in data center </data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+    <edge source="AXTI" target="Ge substrates">
+      <data key="d1">produces</data>
+      <data key="d2">AXTI_REL_0005</data>
+      <data key="d3">In addition, AXT produces Ge substrates used in solar cells for satellite and terrestrial photovoltaic applications.</data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+    <edge source="AXTI" target="solar cells for satellite and terrestrial photovoltaic applications">
+      <data key="d1">serves_market</data>
+      <data key="d2">AXTI_REL_0006</data>
+      <data key="d3">In addition, AXT produces Ge substrates used in solar cells for satellite and terrestrial photovoltaic applications.</data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+    <edge source="AXTI" target="high-purity gallium and germanium raw materials">
+      <data key="d1">produces</data>
+      <data key="d2">AXTI_REL_0007</data>
+      <data key="d3">AXT also has an indirect equity interest in Jiangsu Tongmei Xtal Technology Co., Ltd. (JST), a joint venture that produces high-purity gallium and germanium raw materials, as well as arsenic-related p</data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+    <edge source="AXTI" target="power amplifiers for smartphones and wireless infrastructure">
+      <data key="d1">serves_market</data>
+      <data key="d2">AXTI_REL_0008</data>
+      <data key="d3">Wireless communications and RF devices - GaAs substrates are used in power amplifiers for smartphones and wireless infrastructure.</data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+    <edge source="AXTI" target="satellites">
+      <data key="d1">serves_market</data>
+      <data key="d2">AXTI_REL_0009</data>
+      <data key="d3">Solar power - Ge substrates for high-efficiency multi-junction solar cells used in satellites.</data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+    <edge source="AXTI" target="for InP substrate demand">
+      <data key="d1">benefits_from</data>
+      <data key="d2">AXTI_REL_0010</data>
+      <data key="d3">As hyperscale data centers and AI training/inference clusters scale, demand for higher-bandwidth optical interconnects (800G, 1.6T) has been cited by AXT management as a growth driver for InP substrat</data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+    <edge source="AXTI" target="AI infrastructure capital expenditure">
+      <data key="d1">benefits_from</data>
+      <data key="d2">AXTI_REL_0011</data>
+      <data key="d3">Management has stated in public filings and earnings calls that growth in AI-related data center buildouts is expected to increase demand for indium phosphide substrates used in optical transceivers, </data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+    <edge source="AXTI" target="its joint venture">
+      <data key="d1">depends_on</data>
+      <data key="d2">AXTI_REL_0012</data>
+      <data key="d3">Supply Chain and Raw Materials  AXT depends on its joint venture, JST, for a portion of its raw material supply of high-purity gallium and germanium, which are essential inputs to substrate production</data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+    <edge source="AXTI" target="potential export restrictions on gallium and germanium materials sourced from China, which">
+      <data key="d1">at_risk_from</data>
+      <data key="d2">AXTI_REL_0013</data>
+      <data key="d3">AXT has also disclosed risk related to potential export restrictions on gallium and germanium materials sourced from China, which could affect input costs and availability.</data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+    <edge source="AXTI" target="for revenue growth and improved utilization in coming periods">
+      <data key="d1">benefits_from</data>
+      <data key="d2">AXTI_REL_0014</data>
+      <data key="d3">The company has pointed to recovery in optical communications demand, partly driven by AI data center buildouts, as a potential catalyst for revenue growth and improved utilization in coming periods.</data>
+      <data key="d4">axti_company_overview.txt</data>
+      <data key="d5">AXTI_chunk_0001</data>
+      <data key="d6">medium</data>
+    </edge>
+  </graph>
+</graphml>
